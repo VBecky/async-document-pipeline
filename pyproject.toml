@@ -1,0 +1,19 @@
+[project]
+name = "async-document-pipeline"
+version = "1.0.0"
+description = "Async Document/Media Ingestion Pipeline API"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "config.settings.test"
+python_files = ["test_*.py"]
+testpaths = ["tests"]
+
+[tool.ruff]
+exclude = ["**/migrations/**", ".venv"]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "DJ"]
+ignore = ["DJ008"]
